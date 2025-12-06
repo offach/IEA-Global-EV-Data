@@ -1,0 +1,18 @@
+# Исключаем скрипты создания документов
+**/create_docx.py
+**/create_excel.py
+**/create_presentation.py
+create_*.py
+
+# Исключаем скриншоты
+*.png
+*.PNG
+
+# Стандартные исключения Git
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
